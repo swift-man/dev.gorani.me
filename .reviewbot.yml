@@ -1,0 +1,65 @@
+version: 1
+
+review:
+  include:
+  - "src/content/docs/**/*.md"
+  - "src/**/*.astro"
+  - "src/**/*.ts"
+  - "src/**/*.js"
+  - "src/**/*.css"
+  - "public/**/*.js"
+  - "public/robots.txt"
+  - "public/CNAME"
+  - "scripts/**/*.mjs"
+  - ".github/workflows/**/*.yml"
+  - "astro.config.mjs"
+  - "package.json"
+  - "tsconfig.json"
+  - "README.md"
+  - "AGENTS.md"
+  - ".reviewbot.yml"
+
+  exclude:
+  # local dependencies / build output
+  - "node_modules/**"
+  - ".astro/**"
+  - "dist/**"
+  - ".npm-cache/**"
+
+  # temporary drafts / local notes
+  - "src/temp/**"
+
+  # generated or low-signal files
+  - "package-lock.json"
+  - "public/naver*.html"
+  - "public/favicon.png"
+  - "src/assets/**"
+  - "**/.DS_Store"
+
+  # logs / coverage / caches
+  - "logs/**"
+  - "coverage/**"
+  - "**/*.log"
+  - ".cache/**"
+
+  # local agent/editor state
+  - ".claude/**"
+  - ".codex/**"
+  - ".idea/**"
+  - ".vscode/**"
+
+  # secrets / local-only env files
+  - ".env"
+  - ".env.local"
+  - ".env.*.local"
+
+  always_review:
+  - ".reviewbot.yml"
+  - "AGENTS.md"
+  - "README.md"
+  - "astro.config.mjs"
+  - "src/content.config.ts"
+  - "src/components/CommentsFooter.astro"
+  - "scripts/generate-sitemap-alias.mjs"
+  - ".github/workflows/deploy.yml"
+  - "package.json"
