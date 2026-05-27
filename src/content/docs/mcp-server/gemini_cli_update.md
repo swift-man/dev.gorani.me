@@ -40,6 +40,12 @@ npx @google/gemini-cli@latest
 
 npx는 전역 설치가 아니므로 보통 별도 업데이트보다는 latest 태그로 실행하면 됩니다.
 
+GitHub의 최신 소스를 직접 실행하고 싶다면 다음 방식도 사용할 수 있습니다.
+
+```bash title="shell"
+npx https://github.com/google-gemini/gemini-cli
+```
+
 ## 버전 확인
 
 ```bash title="shell"
