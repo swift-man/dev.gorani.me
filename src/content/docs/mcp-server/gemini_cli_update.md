@@ -60,9 +60,16 @@ gemini --version
 npm install -g @google/gemini-cli@latest
 ```
 
-Preview 또는 nightly를 쓰고 싶다면 다음처럼 설치할 수 있습니다.
+Preview 또는 nightly를 쓰고 싶다면 둘 중 하나만 선택해서 설치하면 됩니다.
+
+> 주의: Preview 및 nightly 채널은 실험적 기능이 포함될 수 있어 stable보다 예상치 못한 버그가 발생할 가능성이 높습니다.
 
 ```bash title="shell"
 npm install -g @google/gemini-cli@preview
+```
+
+또는:
+
+```bash title="shell"
 npm install -g @google/gemini-cli@nightly
 ```
